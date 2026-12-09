@@ -5,6 +5,17 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 
+## Research projects
+
+| Project | Question | Where to start |
+| --- | --- | --- |
+| [MycoBeaver](projects/mycobeaver/README.md) | Can a colony learn to build and maintain useful water infrastructure? | Standalone grid-world and reinforcement-learning trainer |
+| [Resilient knowledge graphs](projects/resilient-knowledge-graphs/README.md) | Which beliefs should a swarm keep, merge, or forget under pressure? | Archive graph, belief model, and disturbance tests |
+| [Information routing](projects/information-routing/README.md) | Which packets should go first when time and energy are limited? | Packet lifecycle and delivery audit |
+| [Active inference](projects/active-inference/README.md) | Does uncertainty-aware navigation beat a simpler controller? | Noisy-position navigation prototype |
+
+The Archive's spacetime, energy model, and disturbance layer are shared experimental infrastructure. The project pages map the existing source files; the root entry points and Python package layout are unchanged.
+
 ## Overview
 
 The Blackhole Archive is a **multi-agent simulation framework** exploring how swarm agents collectively build and maintain knowledge structures under adversarial pressure.
@@ -51,7 +62,7 @@ A successful simulation demonstrates:
 - **Passing GraphLedger validation** (created - pruned - merged = alive)
 - **Healthy V/Ant ratio** (cognitive density per agent)
 
-This proves a **self-sustaining cognitive architecture** where agents collectively build knowledge that doesn't collapse or explode under perturbation.
+These are simulation health checks. They do not on their own establish that the graph retains useful knowledge under perturbation.
 
 ## Recent Fixes (December 2024)
 
